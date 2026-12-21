@@ -1,20 +1,29 @@
 {
   "name": "@typhonjs-config/eslint-config",
-  "version": "0.6.3",
+  "version": "1.0.0-next.1",
   "description": "Provides shared ESLint configs files for TyphonJS projects.",
   "author": "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)",
   "contributors": [
     "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)"
   ],
   "dependencies": {
-    "eslint-plugin-jsdoc": "^46"
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "eslint-plugin-jsdoc": "^65.8.4",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.0.0",
+    "typescript-eslint": "^8.76.0"
   },
   "repository": "github:typhonjs-config/eslint-config",
   "files": [
+    "/index.js",
     "/env",
     "/esm",
+    "/jsdoc",
     "/rules",
-    "/shared"
+    "/shared",
+    "/svelte",
+    "/typescript"
   ],
   "homepage": "https://github.com/typhonjs-config/eslint-config#readme",
   "keywords": [
@@ -23,8 +32,76 @@
     "eslint"
   ],
   "license": "MIT",
-  "directories": {},
   "bugs": {
     "url": "https://github.com/typhonjs-config/eslint-config/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "eslint": ">=10.0.0",
+    "svelte": "^4.2.0 || ^5.0.0",
+    "typescript": ">=5.9.0 <7"
+  },
+  "peerDependenciesMeta": {
+    "svelte": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "svelte": "^5.0.0",
+    "typescript": "~6.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint ."
+  },
+  "exports": {
+    ".": "./index.js",
+    "./esm": "./esm/index.js",
+    "./esm/2022": "./esm/2022/index.js",
+    "./esm/2022/browser": "./esm/2022/browser.js",
+    "./esm/2022/node": "./esm/2022/node.js",
+    "./esm/2022/no-undefined-types": "./esm/2022/no-undefined-types.js",
+    "./esm/2023": "./esm/2023/index.js",
+    "./esm/2023/browser": "./esm/2023/browser.js",
+    "./esm/2023/node": "./esm/2023/node.js",
+    "./esm/2023/no-undefined-types": "./esm/2023/no-undefined-types.js",
+    "./esm/2024": "./esm/2024/index.js",
+    "./esm/2024/browser": "./esm/2024/browser.js",
+    "./esm/2024/node": "./esm/2024/node.js",
+    "./esm/2024/no-undefined-types": "./esm/2024/no-undefined-types.js",
+    "./esm/2025": "./esm/2025/index.js",
+    "./esm/2025/browser": "./esm/2025/browser.js",
+    "./esm/2025/node": "./esm/2025/node.js",
+    "./esm/2025/no-undefined-types": "./esm/2025/no-undefined-types.js",
+    "./esm/2026": "./esm/2026/index.js",
+    "./esm/2026/browser": "./esm/2026/browser.js",
+    "./esm/2026/node": "./esm/2026/node.js",
+    "./esm/2026/no-undefined-types": "./esm/2026/no-undefined-types.js",
+    "./esm/latest": "./esm/latest/index.js",
+    "./esm/latest/browser": "./esm/latest/browser.js",
+    "./esm/latest/node": "./esm/latest/node.js",
+    "./esm/latest/no-undefined-types": "./esm/latest/no-undefined-types.js",
+    "./env/browser": "./env/browser.js",
+    "./env/node": "./env/node.js",
+    "./env/jquery": "./env/jquery.js",
+    "./env/mocha": "./env/mocha.js",
+    "./jsdoc/javascript": "./jsdoc/javascript.js",
+    "./jsdoc/typescript": "./jsdoc/typescript.js",
+    "./typescript": "./typescript/index.js",
+    "./typescript/typed": "./typescript/typed.js",
+    "./typescript/stylistic": "./typescript/stylistic.js",
+    "./svelte": "./svelte/index.js",
+    "./svelte/typescript": "./svelte/typescript.js",
+    "./svelte/typed": "./svelte/typed.js",
+    "./svelte/stylistic": "./svelte/stylistic.js",
+    "./rules/no-undefined-types": "./rules/no-undefined-types/index.js",
+    "./package.json": "./package.json"
   }
 }

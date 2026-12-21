@@ -1,1 +1,1 @@
-module.exports = require('../2022/browser');
+export { default } from '../2026/browser.js';

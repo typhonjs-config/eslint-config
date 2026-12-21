@@ -1,3 +1,4 @@
-module.exports = {
-   "extends": ["./index.js", "../../env/browser.js"]
-}
+import base from './index.js';
+import browser from '../../env/browser.js';
+
+export default [...base, browser];

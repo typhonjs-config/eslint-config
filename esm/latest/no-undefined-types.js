@@ -1,7 +1,1 @@
-module.exports = {
-   "rules": {
-      "jsdoc/no-undefined-types": ["warn", {
-         "definedTypes": require('../../rules/no-undefined-types')(2022)
-      }]
-   }
-}
+export { default } from '../2026/no-undefined-types.js';

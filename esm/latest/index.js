@@ -1,1 +1,1 @@
-module.exports = require('../2022/index');
+export { default } from '../2026/index.js';

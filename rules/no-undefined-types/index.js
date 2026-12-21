@@ -2,15 +2,15 @@
  * Provides a utility function for `jsdoc/no-undefined-types` defining all extra Typescript types not included in
  * `eslint-plugin-jsdoc`.
  *
- * @param {2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015} year - The start year for TS types to include.
+ * @param {2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015} year - The start year for TS types to include.
  *
- * @returns {string[]}
+ * @returns {string[]} TS lib types to include in `no-undefined-types`.
  */
-module.exports = function definedTypes(year)
+export default function definedTypes(year)
 {
-   if (libByYear[year] === void 0)
+   if (!Number.isInteger(year) || !Object.hasOwn(libByYear, year))
    {
-      throw new Error(`@typhonjs-config/eslint-config; Unknown 'no-defined-types' year: ${year}`);
+      throw new Error(`@typhonjs-config/eslint-config; Unknown 'no-undefined-types' year: ${year}`);
    }
 
    const types = [];
@@ -18,7 +18,7 @@ module.exports = function definedTypes(year)
    for (; year >= 2015; year--) { types.push(...libByYear[year]); }
 
    return types;
-};
+}
 
 const lib_2015 = [
    // lib.es5.d.ts - not included in current eslint-jsdoc-plugin base TS types. TODO: more to potentially add!
@@ -163,6 +163,41 @@ const lib_2022 = [
    'RegExpIndicesArray',
 ];
 
+const lib_2023 = [
+   // lib.es2023.intl.d.ts
+   'Intl.NumberFormatOptionsUseGroupingRegistry',
+   'Intl.NumberFormatOptionsSignDisplayRegistry',
+   'Intl.NumberFormatRangePartTypeRegistry',
+   'Intl.NumberFormatRangePartTypes',
+   'Intl.NumberRangeFormatPart',
+   'Intl.StringNumericLiteral',
+];
+
+const lib_2024 = [
+   // lib.es2024.promise.d.ts
+   'PromiseWithResolvers',
+];
+
+const lib_2025 = [
+   // lib.es2025.iterator.d.ts / lib.es2015.iterable.d.ts (iterator helper declarations)
+   'IteratorObject',
+   'AsyncIteratorObject',
+   'IteratorObjectConstructor',
+   'BuiltinIteratorReturn',
+
+   // lib.es2025.collection.d.ts
+   'ReadonlySetLike',
+
+   // lib.es2025.float16.d.ts
+   'Float16Array',
+   'Float16ArrayConstructor',
+];
+
+// ES2026 primarily extends existing types. The TS 7.1 ES2026 declaration set is not
+// yet in the supported TypeScript range of typescript-eslint. Keep this collection
+// explicit; add named declarations once verified against that library.
+const lib_2026 = [];
+
 const libByYear = {
    2015: lib_2015,
    2016: lib_2016,
@@ -171,5 +206,9 @@ const libByYear = {
    2019: lib_2019,
    2020: lib_2020,
    2021: lib_2021,
-   2022: lib_2022
+   2022: lib_2022,
+   2023: lib_2023,
+   2024: lib_2024,
+   2025: lib_2025,
+   2026: lib_2026
 };

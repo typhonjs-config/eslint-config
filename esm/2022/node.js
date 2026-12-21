@@ -1,3 +1,4 @@
-module.exports = {
-   "extends": ["./index.js", "../../env/node.js"]
-}
+import base from './index.js';
+import node from '../../env/node.js';
+
+export default [...base, node];

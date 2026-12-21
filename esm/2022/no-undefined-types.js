@@ -1,7 +1,14 @@
-module.exports = {
-   "rules": {
-      "jsdoc/no-undefined-types": ["warn", {
-         "definedTypes": require('../../rules/no-undefined-types')(2022)
-      }]
+import jsdoc from 'eslint-plugin-jsdoc';
+
+import definedTypes from '../../rules/no-undefined-types/index.js';
+import { javascriptFiles } from '../../shared/files.js';
+
+export default {
+   name: 'typhonjs/jsdoc/no-undefined-types/2022',
+   files: javascriptFiles,
+   plugins: { jsdoc },
+   settings: { jsdoc: { mode: 'typescript' } },
+   rules: {
+      'jsdoc/no-undefined-types': ['warn', { definedTypes: definedTypes(2022) }]
    }
-}
+};

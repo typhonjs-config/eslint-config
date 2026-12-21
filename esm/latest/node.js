@@ -1,1 +1,1 @@
-module.exports = require('../2022/node');
+export { default } from '../2026/node.js';
