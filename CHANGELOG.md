@@ -1,5 +1,5 @@
 ## 1.0.0
-- Breaking: native ESM and ESLint 10 flat configuration; Node.js 18 or newer.
+- Breaking: native ESM and ESLint 10 flat configuration; Node.js 20 or newer.
 
 - Public ES2022 through ES2026 presets and fixed ES2026 latest alias; remove older public presets.
 
