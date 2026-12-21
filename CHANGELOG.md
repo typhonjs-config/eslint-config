@@ -1,3 +1,16 @@
+## 1.0.0
+- Breaking: native ESM and ESLint 10 flat configuration; Node.js 18 or newer.
+
+- Public ES2022 through ES2026 presets and fixed ES2026 latest alias; remove older public presets.
+
+- Preserve cumulative annual JSDoc type collections from ES2015, extending them through ES2026.
+
+- Migrate core formatting rules to ESLint Stylistic 6; retain existing TyphonJS formatting policy.
+
+- Update JSDoc presets and add composable TypeScript, Svelte and optional type-aware linting.
+
+- Add explicit package exports, environment presets, migration example and tests.
+
 ## 0.6.3
 - Turn off `jsdoc/no-defaults` which was enabled in `^46`.
 
