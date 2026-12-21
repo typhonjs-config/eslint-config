@@ -1,4 +1,6 @@
-## 1.0.0
+## 1.0.0-next.1
+- Forthcoming: TS 7.1 support is pending for upstream typescript-eslint compatibility.
+
 - Breaking: native ESM and ESLint 10 flat configuration; Node.js 20 or newer.
 
 - Public ES2022 through ES2026 presets and fixed ES2026 latest alias; remove older public presets.
