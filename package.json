@@ -1,6 +1,6 @@
 {
   "name": "@typhonjs-config/eslint-config",
-  "version": "1.0.0-next.2",
+  "version": "1.0.0-next.3",
   "description": "Provides shared ESLint configs files for TyphonJS projects.",
   "author": "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)",
   "contributors": [
@@ -8,11 +8,11 @@
   ],
   "dependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
-    "eslint-plugin-jsdoc": "^65.8.4",
+    "@stylistic/eslint-plugin": "^6.1.2",
+    "eslint-plugin-jsdoc": "^65.11.0",
     "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.0.0",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.0.0"
   },
   "repository": "github:typhonjs-config/eslint-config",
   "files": [
